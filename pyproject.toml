@@ -10,7 +10,7 @@ license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "blinkpy>=0.25.9",
-    "deepmerge==4.0.0",
+    "deepmerge==4.0.1",
     "paho-mqtt>=2.2.0",
     "pyyaml>=6.0.4",
     "requests>=2.34.2",
@@ -33,7 +33,7 @@ dev = [
 
     # misc
     "jsonschema>=4.26.0",
-    "packaging>=26.3",
+    "packaging>=26.4",
     "attrs>=26.1.0",
 ]
 
@@ -139,7 +139,7 @@ dev = [
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.17.6",
-    "types-pyyaml>=6.0.12.20261113",
+    "types-pyyaml>=6.0.12.20261122",
     "pip-audit>=2.10.1",
 ]
 
