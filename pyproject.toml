@@ -9,7 +9,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
-    "blinkpy>=0.25.9",
+    "blinkpy>=0.26.0",
     "deepmerge==4.0.1",
     "paho-mqtt>=2.2.0",
     "pyyaml>=6.0.4",
@@ -24,7 +24,7 @@ blink2mqtt = "blink2mqtt.app:main"
 [project.optional-dependencies]
 dev = [
     # linting/formatting/static typing
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
 
     # testing/coverage
     "pytest>=9.2.0",
@@ -138,8 +138,8 @@ dev = [
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.6",
-    "types-pyyaml>=6.0.12.20261122",
+    "ruff>=0.17.7",
+    "types-pyyaml>=6.0.12.20261206",
     "pip-audit>=2.10.1",
 ]
 
